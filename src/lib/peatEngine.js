@@ -1,10 +1,10 @@
 import Papa from 'papaparse';
 
 export const VARIABLES = [
-  { key: 'waterTable', label: 'Muka Air Tanah (WT)', unit: 'm', csvCol: 'Water Table' },
-  { key: 'soilMoisture', label: 'Kelembapan Tanah (SM)', unit: '%', csvCol: 'Soil Moisture' },
-  { key: 'temperature', label: 'Suhu Permukaan (Temp)', unit: '°C', csvCol: 'Temperature' },
-  { key: 'rainfall', label: 'Curah Hujan (Rf)', unit: 'mm/hari*', csvCol: 'Rainfall' },
+  { key: 'waterTable', label: 'Muka Air Tanah (WT)', shortLabel: 'Muka Air', unit: 'm', csvCol: 'Water Table' },
+  { key: 'soilMoisture', label: 'Kelembapan Tanah (SM)', shortLabel: 'Kelembapan', unit: '%', csvCol: 'Soil Moisture' },
+  { key: 'temperature', label: 'Suhu Permukaan (Temp)', shortLabel: 'Suhu', unit: '°C', csvCol: 'Temperature' },
+  { key: 'rainfall', label: 'Curah Hujan (Rf)', shortLabel: 'Curah Hujan', unit: 'mm/hari*', csvCol: 'Rainfall' },
 ];
 
 export const RISK_LEVELS = {

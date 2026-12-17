@@ -117,7 +117,7 @@ export function ImputationChartPanel({ rawRows, pipeline, onSelectMethod }) {
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
-                {v.label.split(' ')[0]} ({v.unit})
+                {v.shortLabel} ({v.unit})
               </button>
             ))}
             <button
@@ -366,7 +366,7 @@ export function EvaluationAndForecastPanel({
                   : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
               }`}
             >
-              {v.label.split(' ')[0]}
+              {v.shortLabel}
             </button>
           ))}
         </div>
@@ -545,7 +545,7 @@ export function EvaluationAndForecastPanel({
           (<em>local trend</em>) penurunan atau kenaikan muka air tanah secara langsung sebagaimana
           dibahas dalam Bab III.H modul Syam&apos;ani (2025), ringan dijalankan di browser, dan mudah
           ditafsirkan oleh pengelola lapangan dibandingkan model kotak-hitam seperti LSTM/GRU untuk
-          proyeksi jangka sangat pendek ($h=4$).
+          proyeksi jangka sangat pendek (<em>h = 4</em>).
         </div>
       </div>
     </div>
@@ -800,10 +800,10 @@ export function MethodologyPanel() {
             Alur pemrosesan mengadaptasi tiga tahap keilmuan paket R <strong>peatfr</strong>{' '}
             (Mahdiyasa et al., 2025; Taufik et al., 2022) dan konsep pengolahan deret waktu pada
             modul <strong>Syam&apos;ani (2025)</strong>: (1) pembersihan serta imputasi celah data
-            menggunakan Interpolasi Linier, k-NN berbasis jarak waktu ($k=4$), dan Rata-rata
-            Bergerak ($w=5$); (2) validasi akurasi imputasi dengan metode <em>random masking</em>{' '}
+            menggunakan Interpolasi Linier, k-NN berbasis jarak waktu (<em>k = 4</em>), dan Rata-rata
+            Bergerak (<em>w = 5</em>); (2) validasi akurasi imputasi dengan metode <em>random masking</em>{' '}
             10% menggunakan metrik RMSE dan MAPE (Bab III.D &amp; III.H); serta (3) proyeksi
-            kecenderungan linier muka air tanah untuk $h=4$ langkah ke depan dan pemetaan risiko ke
+            kecenderungan linier muka air tanah untuk <em>h = 4</em> langkah ke depan dan pemetaan risiko ke
             dalam tampilan utama <strong>Kalender Panas Risiko</strong>.
           </p>
         </div>
